@@ -1,4 +1,7 @@
 # **Infocorp Consultoria**
-### Empresa Júnior do Instituto de Computação da UFMT.
-###### https://infocorpjr.com
-###### https://dev.infocorpjr.com
+### Empresa Júnior do Instituto de Computação.
+#### Universidade Federal de Mato Grosso
+
+***
+
+###### https://infocorpjr.com { https://dev.infocorpjr.com }
