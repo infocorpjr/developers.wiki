@@ -1,3 +1,3 @@
 Welcome to the developers wiki!
 
-![Learning program](https://github.com/infocorpjr/developers/blob/master/images/history-of-e-learning.gif)
+![Desenvolvedor Infocorp](https://cdn.dribbble.com/users/1118376/screenshots/3604186/developer-dribbble.gif)
